@@ -41,4 +41,4 @@ This page shows the latest published container images for Bluefin OS.
 
 <!-- LAST_UPDATE -->
 
-_This page is automatically updated via GitHub Actions. Last updated: 2026-12-23 12:53:18 UTC_
+_This page is automatically updated via GitHub Actions. Last updated: 2026-12-24 12:57:27 UTC_
