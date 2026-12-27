@@ -16,9 +16,9 @@ This page shows the latest published container images for Bluefin OS.
 <!-- STABLE_DAILY_IMAGES_START -->
 | Image Name | Publication Date | Package Link |
 | ---------- | ---------------- | ------------ |
-| `stable-daily-20261225` 🏷️ **stable-daily** | 2026-12-25 | [View Package](https://github.com/ublue-os/bluefin/pkgs/container/bluefin/1843777442?tag=stable-daily-20261225) |
-| `stable-daily-20261225` 🏷️ **stable-daily** | 2026-12-25 | [View Package](https://github.com/ublue-os/bluefin/pkgs/container/bluefin/1843777442?tag=stable-daily-20261225) |
-| `stable-daily-20261225` 🏷️ **stable-daily** | 2026-12-25 | [View Package](https://github.com/ublue-os/bluefin/pkgs/container/bluefin/1843777442?tag=stable-daily-20261225) |
+| `stable-daily-20261227` 🏷️ **stable-daily** | 2026-12-27 | [View Package](https://github.com/ublue-os/bluefin/pkgs/container/bluefin/1851123384?tag=stable-daily-20261227) |
+| `stable-daily-20261227` 🏷️ **stable-daily** | 2026-12-27 | [View Package](https://github.com/ublue-os/bluefin/pkgs/container/bluefin/1851123384?tag=stable-daily-20261227) |
+| `stable-daily-20261227` 🏷️ **stable-daily** | 2026-12-27 | [View Package](https://github.com/ublue-os/bluefin/pkgs/container/bluefin/1851123384?tag=stable-daily-20261227) |
 <!-- STABLE_DAILY_IMAGES_END -->
 
 ### GTS Release
@@ -36,4 +36,4 @@ This page shows the latest published container images for Bluefin OS.
 
 <!-- LAST_UPDATE -->
 
-_This page is automatically updated via GitHub Actions. Last updated: 2026-12-26 12:07:21 UTC_
+_This page is automatically updated via GitHub Actions. Last updated: 2026-12-27 12:21:58 UTC_
