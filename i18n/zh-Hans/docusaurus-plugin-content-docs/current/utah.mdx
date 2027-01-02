@@ -15,25 +15,25 @@ Utah 是一个正在积极开发的 alpha 版本。其 `:testing` 容器镜像�
 
 ## 下载
 
-- [最新 ISO](https://projectbluefin.dev/utah-live-latest.iso)
+- [最新 Utah 安装镜像 (AMD / Intel, 关闭安全启动, .raw.xz)](https://projectbluefin.dev/utah-installer-latest.raw.xz)
 
 ## 架构
 
 Utah 横跨两个协同仓库进行组装：
 
-| 仓库                                                                        | 角色                                                                                             |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| [`projectbluefin/utah`](https://github.com/projectbluefin/utah)           | 使用 Bluefin 的包契约与桌面服务组装 bootc 操作系统镜像。                                                |
-| [`projectbluefin/utah-packages`](https://github.com/projectbluefin/utah-packages) | 从经过验证的上游来源构建 GNOME 51 与桌面栈，并发布为 OCI 层。                                        |
+| 仓库                                                                              | 角色                                                          |
+| --------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| [`projectbluefin/utah`](https://github.com/projectbluefin/utah)                   | 使用 Bluefin 的包契约与桌面服务组装 bootc 操作系统镜像。      |
+| [`projectbluefin/utah-packages`](https://github.com/projectbluefin/utah-packages) | 从经过验证的上游来源构建 GNOME 51 与桌面栈，并发布为 OCI 层。 |
 
 ## 镜像流
 
 Utah 定义了四种镜像，对应 Bluefin 的标准目标：`utah`、`utah-nvidia`、`utah-gaming` 和 `utah-nvidia-gaming`。
 
-| 标签        | 流      | 可用性                                |
-| ---------- | ------- | ------------------------------------------- |
-| `:stable`  | Stable  | `ghcr.io/projectbluefin/utah:stable`        |
-| `:testing` | Testing | `ghcr.io/projectbluefin/utah:testing`       |
+| 标签       | 流      | 可用性                                |
+| ---------- | ------- | ------------------------------------- |
+| `:stable`  | Stable  | `ghcr.io/projectbluefin/utah:stable`  |
+| `:testing` | Testing | `ghcr.io/projectbluefin/utah:testing` |
 
 ## 功能与栈
 
