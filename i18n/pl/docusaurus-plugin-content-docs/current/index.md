@@ -30,7 +30,7 @@ Bluefin to:
 - **Sprawdzony model deweloperski** - Doświadczenie dewelopera skupione na kontenerach i otwierające nowym użytkownikom Linuxa [narzędzia używane w cloud native](https://www.cncf.io/). Zobacz strony [Oświadczenie misji](/mission) i [Wartości](/values), aby dowiedzieć się więcej.
 - **Celowo skupiony na świetnym sprzęcie** - Bluefin działa najlepiej na sprzęcie przyjaznym Linuxowi, aby zapewnić użytkownikom możliwie najlepsze doświadczenie bez przestarzałych technologii. Bluefin chce też wspierać OEM sprzedające laptopy i komputery z Linuxem, dąży więc do działania z najlepszą kombinacją oprogramowania i sprzętu. Nie robimy dodatkowych kroków, aby dokumentować albo obejść rzeczy, które kompromitują doświadczenie użytkownika, tak więc w niektórych przypadkach inny system operacyjny jest właściwym wyborem.
 
-Jeśli Twoje wymagania wychodzą poza ten zakres, to **Bluefin może nie być najlepszym wyborem dla Ciebie**. Bluefin może powodować dyskomfort i [poważne uszkodzenia przy nieprawidłowym trzymaniu](/troubleshooting/#am-i-holding-bluefin-wrong).
+Jeśli Twoje wymagania wychodzą poza ten zakres, to **Bluefin może nie być najlepszym wyborem dla Ciebie**. Bluefin może powodować dyskomfort i [poważne uszkodzenia przy nieprawidłowym trzymaniu](/faq/#am-i-holding-bluefin-wrong).
 
 ## Pulpit i funkcje
 

@@ -30,6 +30,7 @@ const sidebars: SidebarsConfig = {
         "sync-folder",
         "command-line",
         "troubleshooting",
+        "faq",
       ],
     },
     {

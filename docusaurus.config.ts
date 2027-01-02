@@ -158,8 +158,8 @@ const config: Config = {
                   from: "/introduction",
                 },
                 {
-                  to: "/troubleshooting",
-                  from: ["/FAQ", "/faq"],
+                  to: "/faq",
+                  from: "/FAQ",
                 },
                 {
                   to: "/server",

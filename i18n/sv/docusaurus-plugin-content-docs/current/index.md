@@ -30,7 +30,7 @@ Bluefin är:
 - **Bevisad utvecklingsmodell** - Utvecklarfokus runt behållare och som exponerar nya Linux-användare för [verktygen som används i molnnativ](https://www.cncf.io/). Se sidorna [Uppdrag](/mission) och [Värderingar](/values) för mer information.
 - **Medvetet fokuserad på utmärkt hårdvara** - Bluefin kör bäst på Linux-vänlig hårdvara för att ge så mycket av en legacy-fri upplevelse som möjligt för användare. Bluefin vill också stödja OEM:ar som säljer Linux-bärbara och stationära datorer, så den strävar att köras med bästa kombinationen av mjukvara och hårdvara. Vi gör inte extra ansträngningar för att dokumentera eller kringgå saker som försämrar användarupplevelsen, så i vissa fall är ett annat operativsystem rätt val.
 
-Om dina krav är utanför detta område, så är **Bluefin kanske inte rätt val för dig**. Bluefin kan orsaka obehag och allvarliga skador [när den hålls felaktigt](/troubleshooting/#am-i-holding-bluefin-wrong). Vi erkänner att för att göra ett bättre skrivbord kommer många delar av den traditionella Linux-skrivbordsupplevelsen inte med oss.
+Om dina krav är utanför detta område, så är **Bluefin kanske inte rätt val för dig**. Bluefin kan orsaka obehag och allvarliga skador [när den hålls felaktigt](/faq/#am-i-holding-bluefin-wrong). Vi erkänner att för att göra ett bättre skrivbord kommer många delar av den traditionella Linux-skrivbordsupplevelsen inte med oss.
 
 ## Skrivbordsupplevelse och funktioner
 

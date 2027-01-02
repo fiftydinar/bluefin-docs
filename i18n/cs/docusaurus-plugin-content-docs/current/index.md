@@ -30,7 +30,7 @@ Bluefin je:
 - **Osvědčený vývojový model** - Vývojářská zkušenost se točí kolem kontejnerů a seznamí nové linuxové uživatele s [nástroji používanými v cloud nativu](https://www.cncf.io/). Více informací najdete na stránkách [Vize](/mission) a [Hodnoty](/values).
   - **Záměrně zaměřený na skvělý hardware** - Bluefin nejlépe běží na hardware přátelský k Linuxu, aby uživatelům poskytl co nejvíce zkušenosti bez dědictví starých systémů. Bluefin také chce podporovat OEM, kteří prodávají linuxové laptopy a stolní počítače, a tak se snaží běžit s nejlepší kombinací softwaru a hardwaru. Nesnažíme se zvlášť dokumentovat ani obcházet věci, které kompromitují uživatelskou zkušenost, takže v některých případech je správná volba jiný operační systém.
 
-Pokud vaše požadavky vycházejí za rámec tohoto rozsahu, tak **Bluefin možná není to pravé pro vás**. Bluefin může způsobit nepohodlí a zranění, [když je držán špatně](/troubleshooting/#am-i-holding-bluefin-wrong). Přiznáváme si, že pro vytvoření lepší pracovní stanice mnoho částí tradiční linuxové zkušenosti s námi nepůjde.
+Pokud vaše požadavky vycházejí za rámec tohoto rozsahu, tak **Bluefin možná není to pravé pro vás**. Bluefin může způsobit nepohodlí a zranění, [když je držán špatně](/faq/#am-i-holding-bluefin-wrong). Přiznáváme si, že pro vytvoření lepší pracovní stanice mnoho částí tradiční linuxové zkušenosti s námi nepůjde.
 
 ## Desktopové prostředí a funkce
 

@@ -30,7 +30,7 @@ Bluefin şöyle tanımlanabilir:
 - **Kanıtlanmış geliştirme modeli** - Geliştirici deneyimi container'lar etrafında şekillenir ve yeni Linux kullanıcılarını [cloud native'de kullanılan araçlarla](https://www.cncf.io/) tanıştırır. Daha fazla bilgi için [Misyon Bildirisi](/mission) ve [Değerler](/values) sayfalarına bakın.
 - **Bilinçli Olarak Harika Donanıma Odaklı** - Bluefin, kullanıcılara mümkün olduğunca eski teknolojilerden arınmış bir deneyim sunmak için Linux dostu donanımlarda en iyi şekilde çalışır. Bluefin ayrıca Linux dizüstü ve masaüstü bilgisayar satan OEM'leri desteklemeyi de amaçlar; bu yüzden yazılım ve donanımın en iyi kombinasyonuyla çalışmaya çabana gösterir. Kullanıcı deneyimini bozan şeyleri belgelemek veya etrafından dolaşmak için özel çaba harcamayız; dolayısıyla bazı durumlarda başka bir işletim sistemi doğru tercih olabilir.
 
-Gereksinimleriniz bu kapsamın dışındaysa, **Bluefin sizin için en doğru seçim olmayabilir**. Bluefin [yanlış tutulduğunda](/troubleshooting/#am-i-holding-bluefin-wrong) rahatsızlık ve zarar verebilir. Daha iyi bir masaüstü sunmak adına geleneksel Linux masaüstü deneyiminin birçok parçasının bizimle gelmeyeceğini biliyoruz.
+Gereksinimleriniz bu kapsamın dışındaysa, **Bluefin sizin için en doğru seçim olmayabilir**. Bluefin [yanlış tutulduğunda](/faq/#am-i-holding-bluefin-wrong) rahatsızlık ve zarar verebilir. Daha iyi bir masaüstü sunmak adına geleneksel Linux masaüstü deneyiminin birçok parçasının bizimle gelmeyeceğini biliyoruz.
 
 ## Masaüstü Deneyimi ve Özellikler
 

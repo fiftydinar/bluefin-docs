@@ -30,7 +30,7 @@ Bluefin adalah:
 - **Model yang terbukti** - Pengalaman pengembang berpusat pada kontainer dan memperkenalkan pengguna Linux baru ke [tools used in cloud native](https://www.cncf.io/). Lihat halaman [Mission Statement](/mission) dan [Values](/values) untuk informasi lebih lanjut.
 - **Sengaja Berfokus pada Hardware Bagus** - Bluefin berjalan terbaik pada hardware yang ramah Linux untuk memberikan pengalaman bebas dari masa lalu sebanyak mungkin. Bluefin juga ingin mendukung OEM yang menjual laptop dan desktop Linux, jadi dia berusaha berjalan dengan kombinasi software dan hardware terbaik. Kami tidak berupaya mendokumentasi atau mengakali hal-hal yang merusak pengalaman pengguna, jadi dalam beberapa kasus sistem operasi lain adalah pilihan yang benar.
 
-Jika persyaratan Anda di luar ruang lingkup ini, maka **Bluefin mungkin bukan pilihan terbaik untuk Anda**. Bluefin dapat menyebabkan ketidaknyaman dan cedera [jika dipegang dengan salah](/troubleshooting/#am-i-holding-bluefin-wrong). Kami menyadari bahwa untuk membuat desktop yang lebih baik, banyak bagian dari pengalaman desktop Linux tradisional tidak akan ikut kami.
+Jika persyaratan Anda di luar ruang lingkup ini, maka **Bluefin mungkin bukan pilihan terbaik untuk Anda**. Bluefin dapat menyebabkan ketidaknyaman dan cedera [jika dipegang dengan salah](/faq/#am-i-holding-bluefin-wrong). Kami menyadari bahwa untuk membuat desktop yang lebih baik, banyak bagian dari pengalaman desktop Linux tradisional tidak akan ikut kami.
 
 ## Pengalaman & Fitur Desktop
 

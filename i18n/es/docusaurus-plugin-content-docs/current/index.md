@@ -30,7 +30,7 @@ Bluefin es:
 - **Modelo de desarrollo demostrado** - experiencia del desarrollador centrada en contenedores y en exponer a los usuarios nuevos de Linux a [las herramientas usadas en cloud native](https://www.cncf.io/). Consulta las páginas [Declaración de misión](/mission) y [Valores](/values) para más información.
 - **A propósito centrado en excelencia de hardware** - Bluefin funciona mejor con hardware compatible con Linux, para ofrecer lo más posible una experiencia libre de obsoletos. Bluefin también quiere a los OEM que venden portátiles y ordenadores de Linux, por lo que se esfuerza en funcionar con la mejor combinación de software y hardware. No hacemos esfuerzos por documentar o salvar cosas que comprometen la experiencia del usuario, así que en algunos casos otro sistema operativo es la elección correcta.
 
-Si tus requisitos están fuera de este alcance, entonces **Bluefin puede que no sea la mejor opción para ti**. Bluefin puede causar incomodidad e incluso heridas [al sostenerlo incorrectamente](/troubleshooting/#am-i-holding-bluefin-wrong). Reconocemos que, para hacer un mejor escritorio, muchas partes de la experiencia tradicional del escritorio de Linux no vendrán con nosotros.
+Si tus requisitos están fuera de este alcance, entonces **Bluefin puede que no sea la mejor opción para ti**. Bluefin puede causar incomodidad e incluso heridas [al sostenerlo incorrectamente](/faq/#am-i-holding-bluefin-wrong). Reconocemos que, para hacer un mejor escritorio, muchas partes de la experiencia tradicional del escritorio de Linux no vendrán con nosotros.
 
 ## Experiencia y funciones del escritorio
 
