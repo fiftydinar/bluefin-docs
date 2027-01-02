@@ -173,12 +173,12 @@ The long term support experience.
 
 📖 **[Read the documentation](/lts)** to learn about features and differences.
 
-| Version         | GPU           | Download                                                                                         | Checksum                                                                             |
-| --------------- | ------------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| Bluefin LTS     | AMD/Intel     | [📥 bluefin-lts-x86_64.iso](https://download.projectbluefin.io/bluefin-lts-x86_64.iso)           | [🔐 Verify](https://download.projectbluefin.io/bluefin-lts-x86_64.iso-CHECKSUM)      |
-| Bluefin LTS     | ARM (aarch64) | [📥 bluefin-lts-aarch64.iso](https://download.projectbluefin.io/bluefin-lts-aarch64.iso)         | [🔐 Verify](https://download.projectbluefin.io/bluefin-lts-aarch64.iso-CHECKSUM)     |
-| Bluefin LTS HWE | AMD/Intel     | [📥 bluefin-lts-hwe-x86_64.iso](https://download.projectbluefin.io/bluefin-lts-hwe-x86_64.iso)   | [🔐 Verify](https://download.projectbluefin.io/bluefin-lts-hwe-x86_64.iso-CHECKSUM)  |
-| Bluefin LTS HWE | ARM (aarch64) | [📥 bluefin-lts-hwe-aarch64.iso](https://download.projectbluefin.io/bluefin-lts-hwe-aarch64.iso) | [🔐 Verify](https://download.projectbluefin.io/bluefin-lts-hwe-aarch64.iso-CHECKSUM) |
+| Version         | GPU           | Download                                                                                 | Checksum                                                                     |
+| --------------- | ------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Bluefin LTS     | AMD/Intel     | [📥 bluefin-lts-x86_64.iso](https://projectbluefin.dev/bluefin-lts-x86_64.iso)           | [🔐 Verify](https://projectbluefin.dev/bluefin-lts-x86_64.iso-CHECKSUM)      |
+| Bluefin LTS     | ARM (aarch64) | [📥 bluefin-lts-aarch64.iso](https://projectbluefin.dev/bluefin-lts-aarch64.iso)         | [🔐 Verify](https://projectbluefin.dev/bluefin-lts-aarch64.iso-CHECKSUM)     |
+| Bluefin LTS HWE | AMD/Intel     | [📥 bluefin-lts-hwe-x86_64.iso](https://projectbluefin.dev/bluefin-lts-hwe-x86_64.iso)   | [🔐 Verify](https://projectbluefin.dev/bluefin-lts-hwe-x86_64.iso-CHECKSUM)  |
+| Bluefin LTS HWE | ARM (aarch64) | [📥 bluefin-lts-hwe-aarch64.iso](https://projectbluefin.dev/bluefin-lts-hwe-aarch64.iso) | [🔐 Verify](https://projectbluefin.dev/bluefin-lts-hwe-aarch64.iso-CHECKSUM) |
 
 ## Download Bluefin GDX
 
@@ -186,9 +186,9 @@ The AI workstation with Nvidia and CUDA.
 
 📖 **[Read the documentation](/gdx)** to learn about features and differences.
 
-| Version     | GPU                    | Download                                                                                         | Checksum                                                                             |
-| ----------- | ---------------------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| Bluefin GDX | AMD/Intel + Nvidia     | [📥 bluefin-gdx-x86_64.iso](https://download.projectbluefin.io/bluefin-gdx-lts-x86_64.iso)       | [🔐 Verify](https://download.projectbluefin.io/bluefin-gdx-lts-x86_64.iso-CHECKSUM)  |
-| Bluefin GDX | ARM (aarch64) + Nvidia | [📥 bluefin-gdx-lts-aarch64.iso](https://download.projectbluefin.io/bluefin-gdx-lts-aarch64.iso) | [🔐 Verify](https://download.projectbluefin.io/bluefin-gdx-lts-aarch64.iso-CHECKSUM) |
+| Version     | GPU                    | Download                                                                                 | Checksum                                                                     |
+| ----------- | ---------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Bluefin GDX | AMD/Intel + Nvidia     | [📥 bluefin-gdx-x86_64.iso](https://projectbluefin.dev/bluefin-gdx-lts-x86_64.iso)       | [🔐 Verify](https://projectbluefin.dev/bluefin-gdx-lts-x86_64.iso-CHECKSUM)  |
+| Bluefin GDX | ARM (aarch64) + Nvidia | [📥 bluefin-gdx-lts-aarch64.iso](https://projectbluefin.dev/bluefin-gdx-lts-aarch64.iso) | [🔐 Verify](https://projectbluefin.dev/bluefin-gdx-lts-aarch64.iso-CHECKSUM) |
 
 ### [Discussion](https://github.com/ublue-os/bluefin/discussions/3232)
