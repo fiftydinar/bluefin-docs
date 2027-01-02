@@ -525,6 +525,57 @@ test("failed GitLab lookup keeps the newer dated Flathub version and saved relea
   assert.deepEqual(reconcile({ ...fresh, currentReleaseVersion: null }), prior);
 });
 
+test("failed release lookup keeps the saved Homebrew date only for the version it belongs to", () => {
+  const prior = {
+    id: "homebrew-tool",
+    packageType: "homebrew",
+    currentReleaseVersion: "1.0",
+    currentReleaseDate: "2026-12-01",
+    updatedAt: "2026-12-01",
+    releases: [
+      { version: "v1.0", date: "2026-12-01", type: "github-release" },
+      { version: "v0.9", date: "2026-11-01", type: "github-release" },
+    ],
+  };
+  const reconcile = (currentReleaseVersion) =>
+    reconcileCatalogSections({
+      flatpakResult: {
+        apps: Array.from({ length: 9 }, (_, i) => ({
+          id: `org.example.App${i}`,
+          packageType: "flatpak",
+          currentReleaseVersion: "1",
+          sourceRepo: { type: "github", owner: "example", repo: `app${i}` },
+        })),
+      },
+      homebrewResult: {
+        apps: [
+          {
+            ...prior,
+            currentReleaseVersion,
+            currentReleaseDate: null,
+            updatedAt: null,
+            releases: [],
+            sourceRepo: { type: "github", owner: "example", repo: "tool" },
+            releaseRefreshFailed: true,
+            releaseRefreshReason: "GitHub release lookup failed",
+          },
+        ],
+      },
+      lastGood: { apps: [prior], collectedAt: "2026-12-02" },
+      nowIso: "2027-01-06",
+    }).apps.find((a) => a.id === prior.id);
+
+  const updated = reconcile("2.0");
+  assert.equal(updated.currentReleaseVersion, "2.0");
+  assert.equal(updated.currentReleaseDate, null);
+  assert.equal(updated.updatedAt, null);
+  assert.deepEqual(updated.releases, prior.releases);
+  // A version Homebrew went back to still has its saved date.
+  assert.equal(reconcile("0.9").currentReleaseDate, "2026-11-01");
+  assert.deepEqual(reconcile("1.0"), prior);
+  assert.deepEqual(reconcile(null), prior);
+});
+
 test("reconcileCatalogSections never stamps retained data with a fresh collection date", () => {
   const lastGood = selectLastGoodSnapshot([
     {

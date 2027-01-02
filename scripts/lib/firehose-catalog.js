@@ -703,8 +703,9 @@ function reconcileCatalogSections({
   let releaseFailedCount = 0;
   const systemicReasons = new Set();
   const releaseFailureReasons = new Set();
+  const newerHomebrewVersions = new Map();
 
-  const apps = [...flatpaks, ...homebrew].flatMap((app) => {
+  let apps = [...flatpaks, ...homebrew].flatMap((app) => {
     if (app.refreshFailed) {
       totalMetadataCandidates++;
       metadataFailedCount++;
@@ -744,6 +745,13 @@ function reconcileCatalogSections({
             },
           ];
         }
+        if (
+          app.packageType === "homebrew" &&
+          app.currentReleaseVersion &&
+          app.currentReleaseVersion !== prior.currentReleaseVersion
+        ) {
+          newerHomebrewVersions.set(app.id, app.currentReleaseVersion);
+        }
         return [stripInternalRefreshFlags(prior)];
       }
     }
@@ -765,6 +773,23 @@ function reconcileCatalogSections({
         (releaseAttemptedCount > 0 &&
           releaseFailedCount / releaseAttemptedCount >=
             WIDESPREAD_FAILURE_RATIO)));
+
+  // Homebrew reports the version it installs even when one release host fails.
+  // Show it, and date it only from a saved release of that same version.
+  if (!widespreadReleaseFailure && newerHomebrewVersions.size > 0) {
+    apps = apps.map((app) =>
+      newerHomebrewVersions.has(app.id)
+        ? normalizeReleaseDates([
+            {
+              ...app,
+              currentReleaseVersion: newerHomebrewVersions.get(app.id),
+              currentReleaseDate: null,
+              updatedAt: null,
+            },
+          ])[0]
+        : app,
+    );
+  }
 
   if (widespreadMetadataFailure) {
     if (priorAt) {

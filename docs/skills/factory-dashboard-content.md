@@ -373,6 +373,8 @@ row. It does not read the external `castrojo.github.io/bluefin-releases` feed.
 - When a Flatpak release lookup fails, keep the saved release history. Use the
   Flathub version and date for the Applications table when the version is
   present and its release date is strictly newer than the saved date.
+- When only isolated release lookups fail, a Homebrew package shows the version
+  Homebrew installs. Its date is blank unless a saved release has that version.
 - For Homebrew packages, preserve the version Homebrew installs and only borrow
   a release date from a matching upstream release tag so monorepo or prerelease
   tags never overwrite the packaged version; resolve short formula aliases

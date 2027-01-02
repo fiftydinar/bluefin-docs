@@ -745,9 +745,12 @@ test("one app whose release lookup fails reuses its prior data without holding b
   assert.equal(out.stateReason, null);
   assert.equal(out.keptFrom, undefined);
 
-  // The single failing app keeps its prior release data instead of going blank
+  // The single failing app keeps its saved history, but shows the version
+  // Homebrew installs, without the date of the older release
   const alpha = out.apps.find((a) => a.id === "homebrew-alpha");
-  assert.equal(alpha.currentReleaseDate, "2026-12-20T00:00:00.000Z");
+  assert.equal(alpha.currentReleaseVersion, "1.1.0");
+  assert.equal(alpha.currentReleaseDate, null);
+  assert.equal(alpha.releases[0].version, "v1.0.0");
 
   // All other apps refresh cleanly
   for (const n of ["bravo", "charlie", "delta", "echo"]) {
@@ -812,10 +815,9 @@ test("a 403 from one repository's own access rules does not stop the other GitHu
 
   assert.equal(out.sourceGeneratedAt, NOW.toISOString());
   assert.equal(out.stateReason, null);
-  assert.equal(
-    out.apps.find((a) => a.id === `homebrew-${blocked}`).currentReleaseDate,
-    "2026-12-20T00:00:00.000Z",
-  );
+  const blockedApp = out.apps.find((a) => a.id === `homebrew-${blocked}`);
+  assert.equal(blockedApp.currentReleaseVersion, "1.1.0");
+  assert.equal(blockedApp.currentReleaseDate, null);
   for (const n of open) {
     assert.equal(
       out.apps.find((a) => a.id === `homebrew-${n}`).currentReleaseDate,
