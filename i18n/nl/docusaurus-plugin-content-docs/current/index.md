@@ -30,7 +30,7 @@ Bluefin is:
 - **Bewezen ontwikkelmodel** - Developer experience gefocust op containers en nieuwe Linux-gebruikers blootstellen aan de [tools die in cloud native worden gebruikt](https://www.cncf.io/). Zie de [Mission Statement](/mission) en [Values](/values)-pagina's voor meer informatie.
 - **Doelbewust gefocust op uitstekende hardware** - Bluefin loopt het beste op linux-vriendelijke hardware, om de gebruikers een zo mogelijk legacy-vrije ervaring te bieden. Bluefin wil ook OEMs ondersteunen die linux-laptops en -desktops verkopen, dus het doet zijn best om de beste combinatie van software en hardware te draaien. We doen niet ons best om dingen die de gebruikerservaring aantasten bewust te documenteren of te omzeilen, dus in sommige gevallen is een ander besturingssysteem de juiste keuze.
 
-Als je buiten deze scope valt, dan **is Bluefin misschien niet de juiste keuze voor jou**. Bluefin kan ongemak en lichamelijke schade veroorzaken [als het verkeerd wordt vastgehouden](/troubleshooting/#am-i-holding-bluefin-wrong). We erkennen dat veel delen van de traditionele linux-desktop-ervaring niet met ons meekomen om een betere desktop te bouwen.
+Als je buiten deze scope valt, dan **is Bluefin misschien niet de juiste keuze voor jou**. Bluefin kan ongemak en lichamelijke schade veroorzaken [als het verkeerd wordt vastgehouden](/faq/#am-i-holding-bluefin-wrong). We erkennen dat veel delen van de traditionele linux-desktop-ervaring niet met ons meekomen om een betere desktop te bouwen.
 
 ## Desktop-ervaring & functies
 
